@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join our mission to support SDGs through local action.">
+    <title>SDG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+            <nav>
+            <div class="logo">United Nations</div>
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#volunteer">Volunteer</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+</nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container" id="home">
+                <h1 id="greeting">Welcome</h1>
+                <h1 class="hero-subtext">Let's make a change</h1>
+                <button onclick="showAlert()">Take Action Now</button><br>
+                <div class="hero-clock">
+                    <p id="current-date"></p>
+                    <h2 id="current-time">00:00:00</h2>
+                </div>
+            </div>
+        </section>
+    <br><br><br>
+
+    <section class="container" id="about">
+                <div class="content-box">
+            <h1> About </h1>
+            <p>
+               The Sustainable Development Goals (SDGs), also known as the Global Goals, were adopted by the United Nations in 2015 as a universal call to action to end poverty, protect the planet, and ensure that by 2030 all people enjoy peace and prosperity.
+            </p>
+            <p>
+                The 17 SDGs are integrated—they recognize that action in one area will affect outcomes in others, and that development must balance social, economic and environmental sustainability.
+            </p>
+            <p>
+                Countries have committed to prioritize progress for those who're furthest behind. The SDGs are designed to end poverty, hunger, AIDS, and discrimination against women and girls.
+            </p>
+            <p>
+                The creativity, knowhow, technology and financial resources from all of society is necessary to achieve the SDGs in every context.
+            </p>
+        </div>
+    </section>
+
+    <br>
+        <h1 class="container" id="activities"> Activities </h1>
+        <section class="sdg-grid">
+            <article>
+                <img src="tree.jpg" alt="Tree planting activity" class="grid-image">
+                <div class="card-content">
+                <span class="sdg-badge sdg-13">SDG 13: Climate Action</span>
+                <h3>CCC backs net-zero through tree-growing activity in Laguna</h3>
+                <p>PAETE, Laguna (PIA) — The Climate Change Commission (CCC) aims to plant more than 15,000 seedlings across 25 hectares of the Caliraya-Lumot Watershed as part of the Net Zero Challenge, the country’s initiative to reduce carbon emissions by 2030.</p><br><br>
+                 <a href="https://pia.gov.ph/news/luzon/calabarzon/ccc-backs-net-zero-through-tree-growing-activity-in-laguna/" target="_blank" class="visit-btn">
+                 Read the full news</a>
+                </div>
+            </article>
+
+            <article>
+                <img src="exhibit.jpg" alt="Exhibit activity" class="grid-image">
+                <div class="card-content">
+                <span class="sdg-badge sdg-10">SDG 10: Reduced Inequalities</span>
+                <h3>Exhibit of artists with autism promotes art with a purpose</h3>
+                <p>With the World Autism Awareness Month theme, “Advancing Neurodiversity and the UN Sustainable Development Goals (SDGs),” the activity aims to create awareness, promote acceptance, and strengthen support for neurodivergent individuals while ensuring their inclusion in efforts to achieve the SDGs.</p>
+            <a href="https://pia.gov.ph/news/exhibit-of-artists-with-autism-promotes-art-with-a-purpose/" target="_blank" class="visit-btn">Read the full news</a>
+            </article>
+
+            <article>
+                <img src="empowerment.jpeg" alt="Women Empowerment in Tanay" class="grid-image">
+                <div class="card-content">
+                 <span class="sdg-badge sdg-5">SDG 5: Gender Equality</span>
+                <h3>PIA barangay forum pushes for IP women empowerment in Tanay</h3>
+                <p>TANAY, Rizal — In an effort to strengthen the awareness of Indigenous Peoples (IP) women on their rights, health, and government programs and initiatives, the Philippine Information Agency (PIA) CALABARZON conducted a barangay forum on March 12, 2026, in Barangay Cuyambay, Tanay, Rizal.</p><br>
+                <a href="https://pia.gov.ph/news/luzon/calabarzon/pia-barangay-forum-pushes-for-ip-women-empowerment-in-tanay/" target="_blank" class="visit-btn">Read the full news</a>
+            </article>
+        </section>
+    </main>
+
+    <br><br><br>
+
+    <section class="form-container" id="volunteer">
+        <h2>Volunteer With Us</h2>
+        <form id="contactForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Your Name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Email Address" required>
+
+             <label for="phone">Number:</label>
+            <input type="phone" id="phone" placeholder="11 digits (e.g. 09123456789)" maxlength="11" >
+
+            <label>AGE</label>
+            <input type="number" id="age" placeholder="1-60"  min="1" max="60" step="1">
+
+            <label>ADDRESS</label>
+            <input type="address" id="address" placeholder="Full Address">
+
+            
+            <label for="message">Why do you want to join?</label>
+            <textarea id="message" rows="4"></textarea>
+            
+            <button type="submit">Submit Application</button>
+            <p id="formFeedback"></p>
+        </form>
+    </section>
+    <br><br><br><br>
+
+   <footer class="footer">
+  <p>&copy; 2026 United Nations</p>
+
+</footer>
+
+    <script src="script.js"></script>
+
+    
+</body>
+</html>

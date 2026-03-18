@@ -1,0 +1,395 @@
+:root {
+    --primary: #006eb5;
+    --secondary: #2b6777;
+    --accent: #f2f2f2;
+    --text: #333;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: var(--text);
+}
+
+h1, h2, h3 {
+    font-family: 'Saira', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase; 
+}
+
+
+
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%; 
+    background: var(--primary);
+    position: relative; 
+    z-index: 1001;     
+}
+
+
+.nav-links.active {
+    left: 0; 
+}
+
+
+.hamburger.is-active .bar:nth-child(2) {
+    opacity: 0;
+}
+.hamburger.is-active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+.hamburger.is-active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+
+
+.hero {
+    text-align: left;
+    padding: 100px 0; /* Vertical padding only */
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://contextsustainability.com/wp-content/uploads/2024/09/sustainable-development-goals-still-life-1-scaled.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    color: #ffffff !important;
+}
+
+.nav-links li {
+    margin-left: 20px;
+    color: #ffffff !important;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.hamburger {
+    display: none; 
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: white; 
+    transition: 0.3s;
+}
+
+/* 2. Show the hamburger on Mobile */
+@media screen and (max-width: 768px) {
+  
+    .nav-links {
+        display: none; 
+        flex-direction: column;
+        position: absolute;
+        top: 100%;         
+        left: 0;
+        width: 100%;
+        background-color: var(--primary);
+        padding: 20px 0;
+        z-index: 1000;    
+    }
+
+
+    .nav-links.active {
+        display: flex; 
+    }
+
+
+    .hamburger {
+        display: flex;
+    }
+}
+
+.logo {
+    color: #ffffff; 
+    font-family: 'Saira', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+#greeting, 
+#current-date, 
+#current-time, 
+.hero p {
+    color: #ffffff;
+}
+
+
+#greeting, #current-time {
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+#greeting {
+    margin-bottom: 0;   
+    line-height: 1.1;
+     
+}
+
+.hero-clock {
+    margin: 5px 0;  
+    font-size: 3rem;
+    padding: 10px;
+    display: inline-block;
+}
+
+.hero-subtext {
+    margin-top: 5px;    
+    line-height: 1.1;
+    font-weight: 300;     
+    text-transform: uppercase;
+    color: #ffffff;
+    font-size: 3rem;
+}
+
+#current-date {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: #a8dadc;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#current-time {
+    font-size: 3rem; 
+    margin: 0;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+@media (max-width: 768px) {
+    #current-time {
+        font-size: 2rem;
+    }
+}
+
+
+.sdg-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 4px;
+    color: white;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.sdg-13 { background-color: #3F7E44; } /* Climate Action Green */
+.sdg-10 { background-color: #E11484; } /* Reduced Inequalities Magenta */
+.sdg-5  { background-color: #FF3A21; } /* Gender Equality Red-Orange */
+
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.sdg-grid {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 20px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+   
+}
+
+article {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+article:hover {
+    transform: translateY(-10px);
+    border-color: var(--secondary);
+}
+
+
+
+.container, 
+.form-container, 
+.sdg-grid {
+    max-width: 1200px; 
+    margin: 0 auto;    
+    padding: 0 5%;     
+    width: 100%;
+    box-sizing: border-box; 
+}
+
+
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid var(--secondary);
+}
+
+.service-item img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.grid-image {
+    width: 100%;
+    height: 200px;       
+    object-fit: cover;   
+    display: block;
+}
+
+
+article {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;    
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 0;     
+    
+}
+
+article h3, 
+article p {
+    margin: 15px 20px; 
+}
+
+
+h1.container {
+    margin-top: 80px;   
+    margin-bottom: 40px; 
+}
+
+
+.card-content {
+    padding: 15px;
+    
+}
+
+.card-content h3 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.external-link-section {
+    text-align: left;    /* Keep text aligned to the left like your Hero */
+    padding: 60px 0;    /* Vertical spacing */
+    background-color: #f9f9f9; 
+}
+
+/* Button styling */
+.visit-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--primary);
+    color: white !important; /* Ensures text is white */
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.visit-btn:hover {
+    background-color: var(--secondary);
+    transform: translateY(-2px);
+}
+
+/* Contact Form Styling */
+#contactForm {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid rgb(201, 201, 201);
+    display: flex;
+    flex-direction: column;
+}
+
+#contactForm label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+#contactForm input, 
+#contactForm textarea {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+#contactForm button {
+    background: var(--primary);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background 0.3s;
+}
+
+#contactForm button:hover {
+    background: #1e3d1a;
+}
+
+#formFeedback {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+  .footer {
+    background-color: #006eb5;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+  }
+
+/* Responsive adjustment */
+@media (max-width: 600px) {
+    .service-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}
