@@ -1,9 +1,4 @@
-/**
- * ECOACTION CONSOLIDATED SCRIPT
- * Features: Live Clock, Dynamic Greeting, Menu Toggle, and Form Validation
- */
 
-// --- FEATURE 1: LIVE CLOCK & DYNAMIC GREETING ---
 function updateHeroContent() {
     const greetingElement = document.getElementById('greeting');
     const dateElement = document.getElementById('current-date');
@@ -37,18 +32,16 @@ setInterval(updateHeroContent, 1000);
 updateHeroContent();
 
 
-// --- FEATURE 2: MOBILE MENU TOGGLE ---
-// --- FEATURE 2: MENU TOGGLE (Mobile) ---
 const hamburger = document.getElementById("hamburger");
 const navMenu = document.getElementById("nav-menu");
 
 if (hamburger && navMenu) {
     hamburger.addEventListener("click", () => {
-        navMenu.classList.toggle("active"); // This triggers the CSS above
+        navMenu.classList.toggle("active"); 
         hamburger.classList.toggle("is-active");
     });
 
-    // Close menu when a link is clicked
+
     document.querySelectorAll(".nav-links a").forEach(n => n.addEventListener("click", () => {
         hamburger.classList.remove("is-active");
         navMenu.classList.remove("active");
@@ -56,7 +49,7 @@ if (hamburger && navMenu) {
 }
 
 
-// --- FEATURE 3: FORM VALIDATION ---
+// --- FORM VALIDATION ---
 const contactForm = document.getElementById('contactForm');
 const formFeedback = document.getElementById('formFeedback');
 
@@ -84,7 +77,7 @@ if (contactForm) {
     });
 }
 
-// --- HELPER FUNCTION: HERO BUTTON ---
+// --- HERO BUTTON ---
 function showAlert() {
     alert("Thank you for your interest! Please scroll down to our volunteer form to join the movement.");
 }
