@@ -6,7 +6,7 @@ function updateHeroContent() {
     
     const now = new Date();
 
-    // 1. Dynamic Greeting based on time of day
+  
     const hour = now.getHours();
     let greetingText = "";
     if (hour < 12) {
@@ -19,15 +19,15 @@ function updateHeroContent() {
     
     if (greetingElement) greetingElement.innerText = greetingText;
 
-    // 2. Dynamic Date (e.g., Wednesday, March 18, 2026)
+   
     const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
     if (dateElement) dateElement.innerText = now.toLocaleDateString(undefined, dateOptions);
 
-    // 3. Live Time (Updates every second)
+    
     if (timeElement) timeElement.innerText = now.toLocaleTimeString();
 }
 
-// Run clock immediately and then every 1000ms (1 second)
+
 setInterval(updateHeroContent, 1000);
 updateHeroContent();
 
@@ -49,19 +49,19 @@ if (hamburger && navMenu) {
 }
 
 
-// --- FORM VALIDATION ---
+
 const contactForm = document.getElementById('contactForm');
 const formFeedback = document.getElementById('formFeedback');
 
 if (contactForm) {
     contactForm.addEventListener('submit', function(event) {
-        event.preventDefault(); // Prevent page reload
+        event.preventDefault(); 
 
         const name = document.getElementById('name').value.trim();
         const email = document.getElementById('email').value.trim();
         const message = document.getElementById('message').value.trim();
 
-        // Simple validation logic
+   
         if (name === "" || email === "" || message === "") {
             formFeedback.innerText = "Please fill in all fields before submitting.";
             formFeedback.style.color = "red";
@@ -69,15 +69,15 @@ if (contactForm) {
             formFeedback.innerText = "Please enter a valid email address.";
             formFeedback.style.color = "red";
         } else {
-            // Success state
+           
             formFeedback.innerText = "Thank you, " + name + "! Your application has been sent.";
             formFeedback.style.color = "green";
-            contactForm.reset(); // Clear the form
+            contactForm.reset(); 
         }
     });
 }
 
-// --- HERO BUTTON ---
+
 function showAlert() {
     alert("Thank you for your interest! Please scroll down to our volunteer form to join the movement.");
 }
