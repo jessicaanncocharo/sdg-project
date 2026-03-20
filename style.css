@@ -57,7 +57,7 @@ nav {
 
 .hero {
     text-align: left;
-    padding: 100px 0; /* Vertical padding only */
+    padding: 100px 0; 
     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
                 url('https://contextsustainability.com/wp-content/uploads/2024/09/sustainable-development-goals-still-life-1-scaled.jpg');
     background-size: cover;
@@ -311,8 +311,8 @@ h1.container {
 }
 
 .external-link-section {
-    text-align: left;    /* Keep text aligned to the left like your Hero */
-    padding: 60px 0;    /* Vertical spacing */
+    text-align: left;    
+    padding: 60px 0;    
     background-color: #f9f9f9; 
 }
 
@@ -321,7 +321,7 @@ h1.container {
     display: inline-block;
     padding: 12px 24px;
     background-color: var(--primary);
-    color: white !important; /* Ensures text is white */
+    color: white !important; 
     text-decoration: none;
     border-radius: 5px;
     font-weight: bold;
